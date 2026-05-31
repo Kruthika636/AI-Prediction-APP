@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Delete Patient</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<div class="page">
+    <div class="card">
+        <div class="card-header">
+            <span class="eyebrow">Delete Patient</span>
+            <h1>Remove a Patient Record</h1>
+            <p>Choose a record from the list and delete it with one click. You can also delete by serial number or MongoDB ID if needed.</p>
+        </div>
+        <div class="card-body">
+            <div class="input-group">
+                <label>Patient ID or Serial Number</label>
+                <input id="deleteId" placeholder="Enter serial # or patient ID">
+            </div>
+            <div class="toolbar">
+                <button class="danger" onclick="deletePatient()">Delete Patient</button>
+                <button class="secondary" onclick="location.href='index.html'">Dashboard</button>
+            </div>
+            <div class="table-wrap">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>#</th>
+                            <th>Name</th>
+                            <th>Email</th>
+                            <th>Glucose</th>
+                            <th>Hb</th>
+                            <th>Cholesterol</th>
+                            <th>Patient ID</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+                    <tbody id="deletePatientList"></tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script src="assets/js/app.js"></script>
+
+</body>
+</html>

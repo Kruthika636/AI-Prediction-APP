@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Add Patient</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<div class="page">
+    <div class="card">
+        <div class="card-header">
+            <span class="eyebrow">New Patient</span>
+            <h1>Add Patient Record</h1>
+            <p>Enter the patient details below. The AI prediction is generated automatically when glucose, haemoglobin, and cholesterol values are filled.</p>
+        </div>
+        <div class="card-body">
+            <div class="grid-2">
+                <div class="input-group">
+                    <label>Full Name</label>
+                    <input type="text" id="name" placeholder="Patient full name">
+                </div>
+                <div class="input-group">
+                    <label>Date Of Birth</label>
+                    <input type="date" id="dob">
+                </div>
+                <div class="input-group">
+                    <label>Email Address</label>
+                    <input type="email" id="email" placeholder="you@example.com">
+                </div>
+                <div class="input-group">
+                    <label>Glucose</label>
+                    <input type="number" id="glucose" placeholder="mg/dL">
+                </div>
+                <div class="input-group">
+                    <label>Haemoglobin</label>
+                    <input type="number" id="hb" placeholder="g/dL">
+                </div>
+                <div class="input-group">
+                    <label>Cholesterol</label>
+                    <input type="number" id="cholesterol" placeholder="mg/dL">
+                </div>
+            </div>
+            <div class="input-group">
+                <label>AI Prediction</label>
+                <input type="text" id="remarks" readonly placeholder="AI prediction will appear here">
+            </div>
+            <div class="toolbar">
+                <button class="primary" onclick="addPatient()">Save Patient</button>
+                <button class="secondary" onclick="location.href='index.html'">Dashboard</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script src="assets/js/app.js"></script>
+
+</body>
+</html>

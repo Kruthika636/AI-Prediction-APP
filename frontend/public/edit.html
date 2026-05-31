@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Edit Patient</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<div class="page">
+    <div class="card">
+        <div class="card-header">
+            <span class="eyebrow">Edit Record</span>
+            <h1>Update Patient Details</h1>
+            <p>Enter the patient ID and edit the record fields. The AI prediction will stay consistent with updated values.</p>
+        </div>
+        <div class="card-body">
+            <div class="input-group">
+                <label>Patient ID</label>
+                <input id="id" placeholder="MongoDB patient ID">
+            </div>
+            <div class="grid-2">
+                <div class="input-group">
+                    <label>Name</label>
+                    <input id="name" placeholder="Patient full name">
+                </div>
+                <div class="input-group">
+                    <label>Email</label>
+                    <input type="email" id="email" placeholder="you@example.com">
+                </div>
+                <div class="input-group">
+                    <label>Date Of Birth</label>
+                    <input type="date" id="dob">
+                </div>
+                <div class="input-group">
+                    <label>Glucose</label>
+                    <input id="glucose" type="number" placeholder="mg/dL">
+                </div>
+                <div class="input-group">
+                    <label>Haemoglobin</label>
+                    <input id="hb" type="number" placeholder="g/dL">
+                </div>
+                <div class="input-group">
+                    <label>Cholesterol</label>
+                    <input id="cholesterol" type="number" placeholder="mg/dL">
+                </div>
+            </div>
+            <div class="input-group">
+                <label>AI Prediction</label>
+                <input type="text" id="remarks" readonly placeholder="AI prediction will appear here">
+            </div>
+            <div class="toolbar">
+                <button class="primary" onclick="updatePatient()">Update Patient</button>
+                <button class="secondary" onclick="location.href='index.html'">Dashboard</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script src="assets/js/app.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Patient Records</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<div class="page">
+    <div class="card">
+        <div class="card-header">
+            <span class="eyebrow">Patient Records</span>
+            <h1>All Saved Patients</h1>
+            <p>Review the AI predictions and health profile for every patient in the database. This table is responsive and easy to scan.</p>
+        </div>
+        <div class="card-body">
+            <div class="table-wrap">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Sl No</th>
+                            <th>Name</th>
+                            <th>Email</th>
+                            <th>Glucose</th>
+                            <th>Hb</th>
+                            <th>Cholesterol</th>
+                            <th>Prediction</th>
+                        </tr>
+                    </thead>
+                    <tbody id="patientTable"></tbody>
+                </table>
+            </div>
+            <div class="toolbar">
+                <button class="secondary" onclick="location.href='index.html'">Dashboard</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script src="assets/js/app.js"></script>
+
+</body>
+</html>
